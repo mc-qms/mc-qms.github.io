@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Manuel Chavez — AI Governance &amp; GxP Quality Systems</title>
+<title>Manuel Chavez: AI Governance &amp; GxP Quality Systems</title>
 <meta name="description" content="Interactive demos of governed AI for regulated quality work: an adversarial audit agent, a procedure generator, and a complete fictional EDMS.">
 <link rel="stylesheet" href="styles.css">
 </head>
@@ -14,7 +14,7 @@
     <h1>Manuel Chavez</h1>
     <p class="title-line">AI Governance &amp; GxP Quality Systems</p>
     <p class="intro">
-      Fourteen years in GMP quality — QC, investigations, and quality systems — now applied to a
+      Fourteen years in GMP quality, QC, investigations, and quality systems, now applied to a
       newer problem: how do you let AI agents do real work in a regulated environment without
       letting them make things up? Everything below is live. Click in and try to break it.
     </p>
@@ -34,7 +34,7 @@
       I don&rsquo;t write the code line by line. I set what has to be true, build the checks that
       prove it, and review and disposition the failures. In quality terms: <em>validate the code,
       test the instructions, qualify the system.</em> The discipline lives in the deterministic
-      parts — registries, scoring, and verification — so the model only has to do the part it is
+      parts, registries, scoring, and verification, so the model only has to do the part it is
       actually good at. A human with the competence to catch the failure modes makes the final call.
     </p>
     <div class="steps">
@@ -44,7 +44,7 @@
       </div>
       <div class="step">
         <h3>2. Check</h3>
-        <p>Deterministic verification — not vibes. If a claim can&rsquo;t be checked against a source, it doesn&rsquo;t ship.</p>
+        <p>Deterministic verification, not vibes. If a claim can&rsquo;t be checked against a source, it doesn&rsquo;t ship.</p>
       </div>
       <div class="step">
         <h3>3. Disposition</h3>
@@ -58,15 +58,46 @@
     <div class="grid">
 
       <article class="card">
+        <p class="card-kicker">Framework</p>
+        <img class="card-img" data-b64="img/semantic-primitives.b64" alt="Screenshot of the Semantic Primitives GitHub repository">
+        <h3>Semantic Primitives</h3>
+        <p>
+          The design vocabulary behind the agents on this page: a registry of named, reusable primitives
+          for governing AI agents in regulated environments, the root words a builder selects
+          and expands into an agent&rsquo;s instructions or skills, so a governance behavior that
+          is hard to specify from a blank page becomes straightforward to write.
+        </p>
+        <p class="card-links">
+          <a href="https://github.com/mc-qms/qms-agent-governance">Read the framework</a>
+        </p>
+      </article>
+      <article class="card">
+        <p class="card-kicker">Proof of concept</p>
+        <img class="card-img" data-b64="img/fictitious-labs-edms.b64" alt="Screenshot of the Fictitious Labs EDMS document library">
+        <h3>Fictitious Labs Inc.: EDMS</h3>
+        <p>
+          The Procedure Machine, pointed at a blank slate: a complete 101-document quality system
+          for a fictional biologics company, generated from ICH, FDA, and CFR sources and adopted
+          into a working document-control system, complete with a superseded method revision,
+          because version traps are where reviewers earn their pay. A framework and a head start,
+          not drop-in controlled documents.
+        </p>
+        <p class="card-links">
+          <a href="https://fictitious-labs-edms.streamlit.app/">Open the live EDMS</a>
+          <span aria-hidden="true">·</span>
+          <a href="https://github.com/mc-qms/fictitious-labs-edms">Source</a>
+        </p>
+      </article>
+      <article class="card">
         <p class="card-kicker">Agent builder</p>
         <img class="card-img" data-b64="img/instructions-included.b64" alt="Screenshot of the Instructions Included app">
         <h3>Instructions Included</h3>
         <p>
-          Describe the agent you need, pick your platform — Claude, ChatGPT, Microsoft 365
-          Copilot, or Gemini — and download a governed build package: instructions, skills, and
+          Describe the agent you need, pick your platform, Claude, ChatGPT, Microsoft 365
+          Copilot, or Gemini, and download a governed build package: instructions, skills, and
           a deployment guide. The design is proposed first, and nothing builds until you confirm
           it. The finished files are validated in code, then read by an independent check that
-          reports what it finds — defects included, shipped unpatched in the report. Designed
+          reports what it finds, defects included, shipped unpatched in the report. Designed
           from the 33 public Semantic Primitives and assembled by a deterministic packager, not
           by prose.
         </p>
@@ -74,41 +105,6 @@
           <a href="https://instructions-included.streamlit.app/">Open the live app</a>
           <span aria-hidden="true">·</span>
           <a href="https://github.com/mc-qms/instructions-included">Source</a>
-        </p>
-      </article>
-      <article class="card">
-        <p class="card-kicker">Adversarial audit</p>
-        <img class="card-img" data-b64="img/the-stranger.b64" alt="Screenshot of The Stranger audit app">
-        <h3>The Stranger</h3>
-        <p>
-          A cold-read audit agent. It receives a finished draft — a deviation, a report, a
-          procedure — with none of the drafter&rsquo;s context or intentions, and reads it the way
-          a skeptical reviewer would: looking for the gap, the unsupported claim, and the sentence
-          that argues with another section. The human dispositions every finding.
-        </p>
-        <p class="card-links">
-          <a href="https://the-stranger-audit.streamlit.app">Open the live app</a>
-        </p>
-      </article>
-      <article class="card">
-        <p class="card-kicker">AI fit assessment</p>
-        <img class="card-img" data-b64="img/picture-this.b64" alt="Screenshot of the Picture This app">
-        <h3>Picture This</h3>
-        <p>
-          Describe a workplace pain point and get an honest assessment: does AI fit here, how
-          would it help, and what won&rsquo;t it fix? The verdict isn&rsquo;t the model&rsquo;s
-          opinion. A classifier answers three diagnostic questions, a rubric in code decides
-          the verdict from those answers, the assessment is drafted around that lock, and a
-          cold-read audit checks it before anyone sees it. When a spreadsheet formula or a
-          change control is the real answer, it says so — and still shows the smaller slice AI
-          could honestly help with, tucked behind an expander marked optional. Nobody hires a
-          capability they can&rsquo;t picture; this is the picturing, with the governance
-          underneath it.
-        </p>
-        <p class="card-links">
-          <a href="https://picture-this.streamlit.app/">Open the live app</a>
-          <span aria-hidden="true">·</span>
-          <a href="https://github.com/mc-qms/picture-this">Source</a>
         </p>
       </article>
       <article class="card">
@@ -128,13 +124,48 @@
         </p>
       </article>
       <article class="card">
+        <p class="card-kicker">Adversarial audit</p>
+        <img class="card-img" data-b64="img/the-stranger.b64" alt="Screenshot of The Stranger audit app">
+        <h3>The Stranger</h3>
+        <p>
+          A cold-read audit agent. It receives a finished draft, a deviation, a report, a
+          procedure, with none of the drafter&rsquo;s context or intentions, and reads it the way
+          a skeptical reviewer would: looking for the gap, the unsupported claim, and the sentence
+          that argues with another section. The human dispositions every finding.
+        </p>
+        <p class="card-links">
+          <a href="https://the-stranger-audit.streamlit.app">Open the live app</a>
+        </p>
+      </article>
+      <article class="card">
+        <p class="card-kicker">AI fit assessment</p>
+        <img class="card-img" data-b64="img/picture-this.b64" alt="Screenshot of the Picture This app">
+        <h3>Picture This</h3>
+        <p>
+          Describe a workplace pain point and get an honest assessment: does AI fit here, how
+          would it help, and what won&rsquo;t it fix? The verdict isn&rsquo;t the model&rsquo;s
+          opinion. A classifier answers three diagnostic questions, a rubric in code decides
+          the verdict from those answers, the assessment is drafted around that lock, and a
+          cold-read audit checks it before anyone sees it. When a spreadsheet formula or a
+          change control is the real answer, it says so, and still shows the smaller slice AI
+          could honestly help with, tucked behind an expander marked optional. Nobody hires a
+          capability they can&rsquo;t picture; this is the picturing, with the governance
+          underneath it.
+        </p>
+        <p class="card-links">
+          <a href="https://picture-this.streamlit.app/">Open the live app</a>
+          <span aria-hidden="true">·</span>
+          <a href="https://github.com/mc-qms/picture-this">Source</a>
+        </p>
+      </article>
+      <article class="card">
         <p class="card-kicker">Review training</p>
         <img class="card-img" data-b64="img/qa-review-sim.b64" alt="Screenshot of the QA Review Simulator">
         <h3>QA Review Simulator</h3>
         <p>
           Review training against the Fictitious Labs library: completed records with planted
-          documentation discrepancies — transcription errors, wrong-version traps, bad
-          corrections — scored deterministically. Flagging compliant entries costs points too,
+          documentation discrepancies, transcription errors, wrong-version traps, bad
+          corrections, scored deterministically. Flagging compliant entries costs points too,
           because that&rsquo;s a failure mode in real review as well.
         </p>
         <p class="card-links">
@@ -144,20 +175,19 @@
         </p>
       </article>
       <article class="card">
-        <p class="card-kicker">Proof of concept</p>
-        <img class="card-img" data-b64="img/fictitious-labs-edms.b64" alt="Screenshot of the Fictitious Labs EDMS document library">
-        <h3>Fictitious Labs Inc. — EDMS</h3>
+        <p class="card-kicker">Training simulation</p>
+        <img class="card-img" data-b64="img/qc-lab-sim.b64" alt="Screenshot of the QC Lab Sim A280 terminal">
+        <h3>QC Lab Sim: A280</h3>
         <p>
-          The Procedure Machine, pointed at a blank slate: a complete 101-document quality system
-          for a fictional biologics company, generated from ICH, FDA, and CFR sources and adopted
-          into a working document-control system — complete with a superseded method revision,
-          because version traps are where reviewers earn their pay. A framework and a head start,
-          not drop-in controlled documents.
+          A text-based training simulation of a UV-Vis protein concentration assay in a QC lab.
+          A deterministic core owns the event log, what actually happened, in order, so the
+          debrief can be audited against the record instead of against a model&rsquo;s memory
+          of the session.
         </p>
         <p class="card-links">
-          <a href="https://fictitious-labs-edms.streamlit.app/">Open the live EDMS</a>
+          <a href="https://qc-a280-sim.streamlit.app">Open the live sim</a>
           <span aria-hidden="true">·</span>
-          <a href="https://github.com/mc-qms/fictitious-labs-edms">Source</a>
+          <a href="https://github.com/mc-qms/qc-a280-sim">Source</a>
         </p>
       </article>
       <article class="card">
@@ -167,12 +197,12 @@
         <p>
           Every QC group has tracker spreadsheets that became the de facto system because the
           LIMS is always coming next year. Tracker Lens leaves the sprawl exactly as it is and
-          puts one governed view over it: the trackers collected into a single sheet — a Power
-          Query collection in a Microsoft shop — with every due date, day count, and excursion
+          puts one governed view over it: the trackers collected into a single sheet, a Power
+          Query collection in a Microsoft shop, with every due date, day count, and excursion
           flag computed in code. The agent&rsquo;s job is deliberately small: say in plain words
           what&rsquo;s overdue, what&rsquo;s due, and what&rsquo;s back; answer questions from
           the same computed facts; name the source for every number. It never does its own math
-          and never writes on its own. The one write belongs to a person — a status, keyed by
+          and never writes on its own. The one write belongs to a person, a status, keyed by
           sample and test, routed back to the source sheet (a Power Automate flow in Excel).
           Result values are never transcribed into the tracker; they live on the CoA.
         </p>
@@ -187,59 +217,16 @@
         <img class="card-img" data-b64="img/jam-extractor.b64" alt="Screenshot of the JAM Extractor GitHub repository">
         <h3>JAM Extractor</h3>
         <p>
-          JAM — Judgement And Memory. An agent package that interviews the person who performs a
+          JAM: Judgement And Memory. An agent package that interviews the person who performs a
           process from memory alone: the governing document stays sealed, and they are never
           allowed to consult it. Then the seal breaks, and the recalled practice is compared
-          against the written steps — including steps owned by supporting documents, reached by
+          against the written steps, including steps owned by supporting documents, reached by
           reference. Every difference is classified with its evidence quoted, and the dispositions
           are left blank for a human. Published as instructions and skills rather than a live app:
           it runs where the real documents live.
         </p>
         <p class="card-links">
           <a href="https://github.com/mc-qms/jam-extractor">Read the package</a>
-        </p>
-      </article>
-      <article class="card">
-        <p class="card-kicker">Framework</p>
-        <img class="card-img" data-b64="img/semantic-primitives.b64" alt="Screenshot of the Semantic Primitives GitHub repository">
-        <h3>Semantic Primitives</h3>
-        <p>
-          The design vocabulary behind the agents on this page: a registry of named, reusable primitives
-          for governing AI agents in regulated environments — the root words a builder selects
-          and expands into an agent&rsquo;s instructions or skills, so a governance behavior that
-          is hard to specify from a blank page becomes straightforward to write.
-        </p>
-        <p class="card-links">
-          <a href="https://github.com/mc-qms/qms-agent-governance">Read the framework</a>
-        </p>
-      </article>
-      <article class="card">
-        <p class="card-kicker">Training simulation</p>
-        <img class="card-img" data-b64="img/qc-lab-sim.b64" alt="Screenshot of the QC Lab Sim A280 terminal">
-        <h3>QC Lab Sim — A280</h3>
-        <p>
-          A text-based training simulation of a UV-Vis protein concentration assay in a QC lab.
-          A deterministic core owns the event log — what actually happened, in order — so the
-          debrief can be audited against the record instead of against a model&rsquo;s memory
-          of the session.
-        </p>
-        <p class="card-links">
-          <a href="https://qc-a280-sim.streamlit.app">Open the live sim</a>
-          <span aria-hidden="true">·</span>
-          <a href="https://github.com/mc-qms/qc-a280-sim">Source</a>
-        </p>
-      </article>
-      <article class="card">
-        <p class="card-kicker">Utility</p>
-        <img class="card-img" data-b64="img/chromeleon-companion.b64" alt="Screenshot of the Chromeleon Source Companion app">
-        <h3>Chromeleon Source Companion</h3>
-        <p>
-          A smaller build, made for a former coworker: a companion tool for working through
-          chromatography source data without fighting the native interface. Not every useful
-          agent is a platform — some are just a colleague&rsquo;s annoying afternoon, removed.
-        </p>
-        <p class="card-links">
-          <a href="https://chromeleon-source-companion.streamlit.app/">Open the live app</a>
         </p>
       </article>
 
